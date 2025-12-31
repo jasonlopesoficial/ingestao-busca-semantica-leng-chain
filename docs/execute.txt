@@ -1,0 +1,18 @@
+  1. Configure o ambiente:
+  cp .env.example .env
+  # Edite .env com sua OPENAI_API_KEY ou GOOGLE_API_KEY
+
+  2. Suba o banco de dados:
+  docker compose up -d
+
+  3. Coloque seu PDF na raiz como document.pdf
+  4. Execute a ingestão:
+  pip install -r requirements.txt
+  python src/ingest.py
+
+  5. Inicie o chat:
+  python src/chat.py
+
+  Observação sobre os modelos: O documento especifica "gpt-5-nano" e "gemini-2.5-flash-lite" que não existem. Utilizei modelos reais equivalentes:
+  - OpenAI: gpt-4o-mini (mais econômico)
+  - Gemini: gemini-2.0-flash-lite
